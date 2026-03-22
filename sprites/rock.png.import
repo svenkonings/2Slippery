@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mfwsssadaveq"
-path="res://.godot/imported/icerock_tile.png-ef5de5e4ab9ac5229144383bd7f44f27.ctex"
+uid="uid://di57y3aakv2pt"
+path="res://.godot/imported/rock.png-df3db6a52b5550609cfe72347aaf985f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/icerock_tile.png"
-dest_files=["res://.godot/imported/icerock_tile.png-ef5de5e4ab9ac5229144383bd7f44f27.ctex"]
+source_file="res://sprites/rock.png"
+dest_files=["res://.godot/imported/rock.png-df3db6a52b5550609cfe72347aaf985f.ctex"]
 
 [params]
 

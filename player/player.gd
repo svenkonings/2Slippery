@@ -1,34 +1,61 @@
 extends CharacterBody2D
 
 
-const PLAYER_UP = preload("uid://x4e6ecclfq58")
-const PLAYER_DOWN = preload("uid://b0kth18klgm0e")
-const PLAYER_LEFT = preload("uid://b7p8oc2dx7eo1")
-const PLAYER_RIGHT = preload("uid://nhoeolinmxm6")
+const PLAYER_UP := preload("uid://x4e6ecclfq58")
+const PLAYER_DOWN := preload("uid://b0kth18klgm0e")
+const PLAYER_LEFT := preload("uid://b7p8oc2dx7eo1")
+const PLAYER_RIGHT := preload("uid://nhoeolinmxm6")
 
-const SPEED = 150.0
+const SPEED := 150.0
 
 @onready var player_sprite: Sprite2D = %PlayerSprite
+@onready var bump_sound: AudioStreamPlayer = %BumpSound
+
+var last_position := Vector2.ZERO
+
+
+func _ready() -> void:
+	last_position = global_position
+
 
 func _physics_process(delta: float) -> void:
+	if Input.is_action_just_pressed("reset"):
+		get_tree().reload_current_scene()
 	# Player can only move when they've stopped sliding
 	if velocity == Vector2.ZERO:
-		if Input.is_action_pressed("ui_up"):
+		if Input.is_action_just_pressed("ui_up"):
 			player_sprite.texture = PLAYER_UP
 			velocity = Vector2.UP * SPEED
-		elif Input.is_action_pressed("ui_down"):
+		elif Input.is_action_just_pressed("ui_down"):
 			player_sprite.texture = PLAYER_DOWN
 			velocity = Vector2.DOWN * SPEED
-		elif Input.is_action_pressed("ui_left"):
+		elif Input.is_action_just_pressed("ui_left"):
 			player_sprite.texture = PLAYER_LEFT
 			velocity = Vector2.LEFT * SPEED
-		elif Input.is_action_pressed("ui_right"):
+		elif Input.is_action_just_pressed("ui_right"):
 			player_sprite.texture = PLAYER_RIGHT
 			velocity = Vector2.RIGHT * SPEED
 	
 	# Apply movement
 	if velocity != Vector2.ZERO:
 		var collision := move_and_collide(velocity * delta)
+		# Stop moving and snap to tile on collision
 		if collision:
 			global_position = global_position.snappedf(16)
 			velocity = Vector2.ZERO
+			# Play bump sound if the player moved
+			if last_position != global_position:
+				bump_sound.play()
+				last_position = global_position
+			# Notify the collider
+			var collider := collision.get_collider()
+			if collider.has_method("player_collision"):
+				collider.player_collision(self, collision)
+
+
+func fall(fall_position: Vector2, fall_direction: Vector2):
+	global_position = fall_position
+	player_sprite.texture = PLAYER_UP
+	var fall_angle := fall_direction.rotated(0.5 * PI).angle()
+	player_sprite.rotate(fall_angle)
+	

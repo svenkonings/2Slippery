@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bf7laop8411ov"]
+
+[ext_resource type="Texture2D" uid="uid://di57y3aakv2pt" path="res://sprites/rock.png" id="1_d1bt4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dh84n"]
+size = Vector2(16, 16)
+
+[node name="Rock" type="StaticBody2D" unique_id=143095066]
+
+[node name="RockSprite" type="Sprite2D" parent="." unique_id=262960884]
+position = Vector2(8, 8)
+texture = ExtResource("1_d1bt4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=793702138]
+position = Vector2(8, 8)
+shape = SubResource("RectangleShape2D_dh84n")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckm23vwe0yiti"
-path="res://.godot/imported/rock_tile.png-84bb1a3d4ef59f320e9bd862e1557902.ctex"
+uid="uid://d1liwtrkj3q8e"
+path="res://.godot/imported/shatter_rock.png-c48e7a0208b2c2760b1a97bb72097963.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/rock_tile.png"
-dest_files=["res://.godot/imported/rock_tile.png-84bb1a3d4ef59f320e9bd862e1557902.ctex"]
+source_file="res://sprites/shatter_rock.png"
+dest_files=["res://.godot/imported/shatter_rock.png-c48e7a0208b2c2760b1a97bb72097963.ctex"]
 
 [params]
 

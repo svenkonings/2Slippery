@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://vfxc7e1h4m0y"]
+
+[ext_resource type="Texture2D" uid="uid://d1liwtrkj3q8e" path="res://sprites/shatter_rock.png" id="1_3tsim"]
+[ext_resource type="Script" uid="uid://conn7a8obi47l" path="res://objects/shatter_rock.gd" id="1_eplvg"]
+[ext_resource type="AudioStream" uid="uid://bvstea6ja2f0s" path="res://sounds/ice_shatter.wav" id="2_eplvg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkfr6"]
+size = Vector2(16, 16)
+
+[node name="ShatterRock" type="StaticBody2D" unique_id=622532168]
+script = ExtResource("1_eplvg")
+
+[node name="ShatterRockSprite" type="Sprite2D" parent="." unique_id=483942256]
+position = Vector2(8, 8)
+texture = ExtResource("1_3tsim")
+
+[node name="ShatterRockCollisionShape" type="CollisionShape2D" parent="." unique_id=1642990304]
+unique_name_in_owner = true
+position = Vector2(8, 8)
+shape = SubResource("RectangleShape2D_mkfr6")
+
+[node name="ShatterSound" type="AudioStreamPlayer" parent="." unique_id=947617002]
+unique_name_in_owner = true
+stream = ExtResource("2_eplvg")

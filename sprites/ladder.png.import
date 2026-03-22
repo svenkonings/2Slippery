@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bb60mfow1mkym"
-path="res://.godot/imported/shatterrock_tile.png-069a88402975c15a5a2f9d62350ca0e1.ctex"
+uid="uid://d1kxvy14lib0e"
+path="res://.godot/imported/ladder.png-0f4e6d76d5edde2e6fa4379b7a9cd8d5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/shatterrock_tile.png"
-dest_files=["res://.godot/imported/shatterrock_tile.png-069a88402975c15a5a2f9d62350ca0e1.ctex"]
+source_file="res://sprites/ladder.png"
+dest_files=["res://.godot/imported/ladder.png-0f4e6d76d5edde2e6fa4379b7a9cd8d5.ctex"]
 
 [params]
 
