@@ -7,8 +7,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rkbax"]
 size = Vector2(11, 11)
 
-[node name="Player" type="CharacterBody2D" unique_id=411533279]
+[node name="Player" type="CharacterBody2D" unique_id=411533279 groups=["player"]]
 z_index = 1
+y_sort_enabled = true
 motion_mode = 1
 platform_on_leave = 2
 script = ExtResource("1_rkbax")

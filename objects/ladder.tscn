@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://crj7cd2fv1m7e"]
+
+[ext_resource type="Texture2D" uid="uid://d1kxvy14lib0e" path="res://sprites/ladder.png" id="1_35d8n"]
+[ext_resource type="Script" uid="uid://dqomgm1u44jg7" path="res://objects/ladder.gd" id="1_fl55t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nse5v"]
+size = Vector2(16, 16)
+
+[node name="Ladder" type="Area2D" unique_id=447789062]
+z_index = 1
+y_sort_enabled = true
+monitorable = false
+script = ExtResource("1_fl55t")
+
+[node name="LadderSprite" type="Sprite2D" parent="." unique_id=1291172872]
+position = Vector2(8, 16)
+texture = ExtResource("1_35d8n")
+
+[node name="LadderCollisionShape" type="CollisionShape2D" parent="." unique_id=1657383358]
+position = Vector2(8, 24)
+shape = SubResource("RectangleShape2D_nse5v")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
