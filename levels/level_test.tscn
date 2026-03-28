@@ -1,32 +1,42 @@
-[gd_scene format=4 uid="uid://bpaxugq1o5hhb"]
+[gd_scene format=4 uid="uid://bsavah1kvo8vh"]
 
-[ext_resource type="PackedScene" uid="uid://jkxfvvo4m74n" path="res://tiles/ice_tiles.tscn" id="1_76ugp"]
-[ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_e8p81"]
-[ext_resource type="PackedScene" uid="uid://jpmkmxq7nmlf" path="res://sounds/background_music.tscn" id="3_55gdq"]
-[ext_resource type="PackedScene" uid="uid://cakgxvnx0fq81" path="res://objects/ice_rock.tscn" id="4_crte6"]
-[ext_resource type="PackedScene" uid="uid://ty8xrtgvecjt" path="res://objects/broken_ice.tscn" id="5_hq01p"]
-[ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_fjysh"]
-[ext_resource type="PackedScene" uid="uid://vfxc7e1h4m0y" path="res://objects/shatter_rock.tscn" id="7_bcewn"]
+[ext_resource type="PackedScene" uid="uid://jkxfvvo4m74n" path="res://tiles/ice_tiles.tscn" id="1_cd850"]
+[ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_gcim3"]
+[ext_resource type="PackedScene" uid="uid://jpmkmxq7nmlf" path="res://sounds/background_music.tscn" id="3_d4l3b"]
+[ext_resource type="PackedScene" uid="uid://cakgxvnx0fq81" path="res://objects/ice_rock.tscn" id="4_41qk1"]
+[ext_resource type="PackedScene" uid="uid://ty8xrtgvecjt" path="res://objects/broken_ice.tscn" id="5_ca4i1"]
+[ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_8sp67"]
+[ext_resource type="PackedScene" uid="uid://vfxc7e1h4m0y" path="res://objects/shatter_rock.tscn" id="7_qyf36"]
+[ext_resource type="PackedScene" uid="uid://crj7cd2fv1m7e" path="res://objects/ladder.tscn" id="8_f33k1"]
+[ext_resource type="PackedScene" uid="uid://bpaxugq1o5hhb" path="res://levels/level1.tscn" id="9_6hwsd"]
+[ext_resource type="PackedScene" uid="uid://c2357quo87hto" path="res://objects/cracked_ice.tscn" id="10_p60vf"]
 
-[node name="Level2" type="Node2D" unique_id=1791475110]
+[node name="Level1" type="Node2D" unique_id=1791475110]
 y_sort_enabled = true
 
-[node name="IceTiles" parent="." unique_id=862020240 instance=ExtResource("1_76ugp")]
+[node name="IceTiles" parent="." unique_id=862020240 instance=ExtResource("1_cd850")]
 tile_map_data = PackedByteArray("AAAAAAEAAAAIAAMAAAAAAAIAAAAIAAMAAAAAAAMAAAAIAAMAAAAAAAQAAAAIAAMAAAAAAAUAAAAIAAMAAAAAAAYAAAAIAAMAAAAAAAcAAAAIAAMAAAAAAAAAAAAIAAIAAAABAAAAAAAHAAQAAAACAAAAAAAHAAQAAAADAAAAAAAHAAQAAAAEAAAAAAAHAAQAAAAFAAAAAAAHAAQAAAAGAAAAAAAHAAQAAAAHAAAAAAAHAAQAAAAIAAAAAAAHAAQAAAAJAAAAAAAHAAQAAAAKAAAAAAAHAAQAAAALAAAAAAAHAAQAAAAMAAAAAAAHAAQAAAANAAAAAAAHAAQAAAAOAAAAAAAHAAQAAAAPAAAAAAAGAAIAAAAPAAEAAAAGAAMAAAAPAAIAAAAGAAMAAAAPAAMAAAAGAAMAAAAPAAQAAAAGAAMAAAAPAAUAAAAGAAMAAAAPAAYAAAAGAAMAAAAPAAcAAAAGAAMAAAAOAAgAAAAIAAEAAAANAAgAAAAIAAEAAAAMAAgAAAAIAAEAAAALAAgAAAAIAAEAAAAKAAgAAAAIAAEAAAAJAAgAAAAIAAEAAAAIAAgAAAAIAAEAAAAHAAgAAAAIAAEAAAAGAAgAAAAIAAEAAAAFAAgAAAAIAAEAAAAEAAgAAAAIAAEAAAADAAgAAAAIAAEAAAACAAgAAAAIAAEAAAABAAgAAAAIAAEAAAAAAAgAAAAIAAEAAAAPAAgAAAAIAAEAAAABAAcAAAAEAAQAAAACAAcAAAAEAAQAAAACAAYAAAAEAAQAAAADAAYAAAAEAAQAAAADAAUAAAAEAAQAAAAEAAUAAAAEAAQAAAAFAAUAAAAEAAQAAAAIAAUAAAAEAAQAAAAIAAQAAAAEAAQAAAAJAAQAAAAEAAQAAAAKAAQAAAAEAAQAAAALAAQAAAAEAAQAAAAMAAQAAAAEAAQAAAAMAAMAAAAEAAQAAAANAAMAAAAEAAQAAAANAAIAAAAEAAQAAAAOAAIAAAAEAAQAAAAOAAEAAAAEAAQAAAANAAEAAAAEAAQAAAAMAAEAAAAEAAQAAAALAAEAAAAEAAQAAAAKAAEAAAAEAAQAAAAJAAEAAAAEAAQAAAAIAAEAAAAEAAQAAAAHAAEAAAAEAAQAAAAGAAEAAAAEAAQAAAAFAAEAAAAEAAQAAAAEAAEAAAAEAAQAAAADAAEAAAAEAAQAAAACAAEAAAAEAAQAAAABAAEAAAAEAAQAAAABAAIAAAAEAAQAAAABAAMAAAAEAAQAAAABAAQAAAAEAAQAAAABAAUAAAAEAAQAAAABAAYAAAAEAAQAAAACAAUAAAAEAAQAAAACAAQAAAAEAAQAAAACAAMAAAAEAAQAAAACAAIAAAAEAAQAAAADAAIAAAAEAAQAAAAEAAIAAAAEAAQAAAAEAAMAAAAEAAQAAAAFAAMAAAAEAAQAAAADAAMAAAAEAAQAAAADAAQAAAAEAAQAAAAEAAQAAAAEAAQAAAAFAAQAAAAEAAQAAAAGAAIAAAAEAAQAAAAHAAIAAAAEAAQAAAAFAAIAAAAEAAQAAAAHAAMAAAAEAAQAAAAHAAQAAAAEAAQAAAAIAAMAAAAEAAQAAAAJAAMAAAAEAAQAAAAJAAIAAAAEAAQAAAAKAAIAAAAEAAQAAAALAAIAAAAEAAQAAAAIAAIAAAAEAAQAAAAMAAIAAAAEAAQAAAALAAMAAAAEAAQAAAAKAAMAAAAEAAQAAAAKAAUAAAAEAAQAAAAHAAYAAAAEAAQAAAAGAAYAAAAEAAQAAAAFAAYAAAAEAAQAAAAEAAYAAAAEAAQAAAAEAAcAAAAEAAQAAAADAAcAAAAEAAQAAAAFAAcAAAAEAAQAAAAGAAcAAAAEAAQAAAAHAAcAAAAEAAQAAAAIAAcAAAAEAAQAAAAJAAcAAAAEAAQAAAAKAAcAAAAEAAQAAAALAAcAAAAEAAQAAAAMAAcAAAAEAAQAAAANAAcAAAAEAAQAAAAOAAcAAAAEAAQAAAAOAAYAAAAEAAQAAAAOAAUAAAAEAAQAAAAOAAQAAAAEAAQAAAAOAAMAAAAEAAQAAAANAAQAAAAEAAQAAAANAAUAAAAEAAQAAAAMAAUAAAAEAAQAAAAMAAYAAAAEAAQAAAANAAYAAAAEAAQAAAALAAYAAAAEAAQAAAALAAUAAAAEAAQAAAAKAAYAAAAEAAQAAAAJAAYAAAAEAAQAAAAIAAYAAAAEAAQAAAAGAAUAAAAEAAQAAAAGAAQAAAAEAAQAAAAGAAMAAAAEAAQAAAAJAAUAAAAEAAQAAAAHAAUAAAAEAAQAAAA=")
 
-[node name="Player" parent="." unique_id=411533279 instance=ExtResource("2_e8p81")]
+[node name="Player" parent="." unique_id=411533279 instance=ExtResource("2_gcim3")]
 position = Vector2(64, 80)
 
-[node name="BackgroundMusic" parent="." unique_id=765666589 instance=ExtResource("3_55gdq")]
+[node name="BackgroundMusic" parent="." unique_id=765666589 instance=ExtResource("3_d4l3b")]
 
-[node name="IceRock" parent="." unique_id=805536525 instance=ExtResource("4_crte6")]
+[node name="IceRock" parent="." unique_id=805536525 instance=ExtResource("4_41qk1")]
 position = Vector2(32, 80)
 
-[node name="BrokenIce" parent="." unique_id=1818019751 instance=ExtResource("5_hq01p")]
+[node name="BrokenIce" parent="." unique_id=1818019751 instance=ExtResource("5_ca4i1")]
 position = Vector2(64, 48)
 
-[node name="Rock" parent="." unique_id=143095066 instance=ExtResource("6_fjysh")]
-position = Vector2(96, 80)
+[node name="Rock" parent="." unique_id=143095066 instance=ExtResource("6_8sp67")]
+position = Vector2(160, 80)
 
-[node name="ShatterRock" parent="." unique_id=622532168 instance=ExtResource("7_bcewn")]
+[node name="ShatterRock" parent="." unique_id=622532168 instance=ExtResource("7_qyf36")]
 position = Vector2(64, 112)
+
+[node name="Ladder" parent="." unique_id=447789062 instance=ExtResource("8_f33k1")]
+position = Vector2(64, 80)
+next_scene = ExtResource("9_6hwsd")
+
+[node name="CrackedIce" parent="." unique_id=91749290 instance=ExtResource("10_p60vf")]
+position = Vector2(112, 80)

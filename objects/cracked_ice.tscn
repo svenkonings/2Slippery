@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c2357quo87hto"]
+
+[ext_resource type="Script" uid="uid://thxsq7mfwv5e" path="res://objects/cracked_ice.gd" id="1_aawuu"]
+[ext_resource type="Texture2D" uid="uid://dx1vkvg82yxt1" path="res://sprites/cracked_ice.png" id="1_hue88"]
+[ext_resource type="AudioStream" uid="uid://dbhngh84qa0wk" path="res://sounds/ice_cracking.wav" id="2_aawuu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6cqdu"]
+size = Vector2(16, 16)
+
+[node name="CrackedIce" type="Area2D" unique_id=91749290]
+script = ExtResource("1_aawuu")
+
+[node name="CrackedIceSprite" type="Sprite2D" parent="." unique_id=282748135]
+position = Vector2(8, 8)
+texture = ExtResource("1_hue88")
+
+[node name="CrackedIceCollisionShape" type="CollisionShape2D" parent="." unique_id=1942670044]
+unique_name_in_owner = true
+position = Vector2(8, 8)
+shape = SubResource("RectangleShape2D_6cqdu")
+
+[node name="IceCrackingSound" type="AudioStreamPlayer" parent="." unique_id=2094122765]
+unique_name_in_owner = true
+stream = ExtResource("2_aawuu")
+
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
