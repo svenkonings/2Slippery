@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://d1kxvy14lib0e" path="res://sprites/ladder.png" id="1_35d8n"]
 [ext_resource type="Script" uid="uid://dqomgm1u44jg7" path="res://objects/ladder.gd" id="1_fl55t"]
+[ext_resource type="AudioStream" uid="uid://dphu0w4d0wov8" path="res://sounds/level_complete.wav" id="3_cu8ad"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nse5v"]
 size = Vector2(15, 15)
@@ -19,5 +20,9 @@ texture = ExtResource("1_35d8n")
 [node name="LadderCollisionShape" type="CollisionShape2D" parent="." unique_id=1657383358]
 position = Vector2(8, 24)
 shape = SubResource("RectangleShape2D_nse5v")
+
+[node name="LevelCompleteSound" type="AudioStreamPlayer" parent="." unique_id=100353066]
+unique_name_in_owner = true
+stream = ExtResource("3_cu8ad")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
