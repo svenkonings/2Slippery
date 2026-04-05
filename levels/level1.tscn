@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_e8p81"]
 [ext_resource type="PackedScene" uid="uid://jpmkmxq7nmlf" path="res://sounds/background_music.tscn" id="3_55gdq"]
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_fjysh"]
-[ext_resource type="PackedScene" uid="uid://bq5eego7peluk" path="res://levels/level2.tscn" id="6_pdpul"]
 [ext_resource type="PackedScene" uid="uid://crj7cd2fv1m7e" path="res://objects/ladder.tscn" id="7_8hd6v"]
 [ext_resource type="PackedScene" uid="uid://bqax3uufwi0yx" path="res://tutorial/tutorial.tscn" id="7_045es"]
 
@@ -83,4 +82,4 @@ position = Vector2(64, 96)
 
 [node name="Ladder" parent="." unique_id=447789062 instance=ExtResource("7_8hd6v")]
 position = Vector2(160, 144)
-next_scene = ExtResource("6_pdpul")
+next_scene_path = "uid://bq5eego7peluk"

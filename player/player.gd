@@ -5,6 +5,7 @@ const PLAYER_UP := preload("uid://x4e6ecclfq58")
 const PLAYER_DOWN := preload("uid://b0kth18klgm0e")
 const PLAYER_LEFT := preload("uid://b7p8oc2dx7eo1")
 const PLAYER_RIGHT := preload("uid://nhoeolinmxm6")
+const LEVEL_3 := "uid://cj8x3ydj2lqs3"
 
 const SPEED := 150.0
 
@@ -84,7 +85,7 @@ func check_code() -> void:
 		code_step = 0
 	
 	if code_step == 10:
-		print("KONAMI")
+		get_tree().change_scene_to_file.call_deferred(LEVEL_3)
 
 
 func fall(fall_position: Vector2, fall_direction: Vector2) -> void:

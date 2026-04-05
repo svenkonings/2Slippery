@@ -27,11 +27,8 @@ offset = Vector2(8, 8)
 
 [node name="BackgroundMusic" parent="." unique_id=765666589 instance=ExtResource("3_76ugp")]
 
-[node name="IceRock" parent="." unique_id=805536525 instance=ExtResource("4_s1bpp")]
-position = Vector2(64, 96)
-
-[node name="ShatterRock" parent="." unique_id=715629704 instance=ExtResource("6_76ugp")]
-position = Vector2(32, 48)
+[node name="Rock" parent="." unique_id=844441842 instance=ExtResource("4_e8p81")]
+position = Vector2(80, 64)
 
 [node name="Rock2" parent="." unique_id=1061469663 instance=ExtResource("4_e8p81")]
 position = Vector2(64, 48)
@@ -54,17 +51,8 @@ position = Vector2(80, 32)
 [node name="Rock8" parent="." unique_id=92611152 instance=ExtResource("4_e8p81")]
 position = Vector2(64, 0)
 
-[node name="IceRock2" parent="." unique_id=764899223 instance=ExtResource("4_s1bpp")]
-position = Vector2(80, 16)
-
 [node name="Rock9" parent="." unique_id=454535472 instance=ExtResource("4_e8p81")]
 position = Vector2(16, 48)
-
-[node name="ShatterRock2" parent="." unique_id=243150862 instance=ExtResource("6_76ugp")]
-position = Vector2(32, 64)
-
-[node name="Rock" parent="." unique_id=844441842 instance=ExtResource("4_e8p81")]
-position = Vector2(80, 64)
 
 [node name="Rock10" parent="." unique_id=1410842520 instance=ExtResource("4_e8p81")]
 position = Vector2(64, 176)
@@ -99,35 +87,14 @@ position = Vector2(128, 112)
 [node name="Rock20" parent="." unique_id=812139514 instance=ExtResource("4_e8p81")]
 position = Vector2(176, 96)
 
-[node name="ShatterRock3" parent="." unique_id=626604313 instance=ExtResource("6_76ugp")]
-position = Vector2(160, 48)
-
-[node name="IceRock3" parent="." unique_id=892216762 instance=ExtResource("4_s1bpp")]
-position = Vector2(192, 64)
-
 [node name="Rock21" parent="." unique_id=1166402279 instance=ExtResource("4_e8p81")]
 position = Vector2(160, 16)
 
 [node name="Rock22" parent="." unique_id=1219718788 instance=ExtResource("4_e8p81")]
 position = Vector2(208, 32)
 
-[node name="ShatterRock4" parent="." unique_id=1936926342 instance=ExtResource("6_76ugp")]
-position = Vector2(208, 160)
-
-[node name="IceRock4" parent="." unique_id=170165061 instance=ExtResource("4_s1bpp")]
-position = Vector2(224, 160)
-
-[node name="IceRock5" parent="." unique_id=886384536 instance=ExtResource("4_s1bpp")]
-position = Vector2(256, 160)
-
 [node name="Rock23" parent="." unique_id=1873860788 instance=ExtResource("4_e8p81")]
 position = Vector2(192, 128)
-
-[node name="ShatterRock5" parent="." unique_id=622532168 instance=ExtResource("6_76ugp")]
-position = Vector2(224, 112)
-
-[node name="ShatterRock6" parent="." unique_id=1023533972 instance=ExtResource("6_76ugp")]
-position = Vector2(256, 112)
 
 [node name="Rock24" parent="." unique_id=1938794370 instance=ExtResource("4_e8p81")]
 position = Vector2(208, 176)
@@ -150,12 +117,6 @@ position = Vector2(144, 64)
 [node name="Rock30" parent="." unique_id=299371038 instance=ExtResource("4_e8p81")]
 position = Vector2(288, 112)
 
-[node name="Ladder" parent="." unique_id=447789062 instance=ExtResource("7_76ugp")]
-position = Vector2(16, 176)
-
-[node name="IceRock6" parent="." unique_id=1475011015 instance=ExtResource("4_s1bpp")]
-position = Vector2(32, 208)
-
 [node name="Rock31" parent="." unique_id=1675958692 instance=ExtResource("4_e8p81")]
 position = Vector2(0, 192)
 
@@ -176,3 +137,43 @@ position = Vector2(272, 240)
 
 [node name="Rock37" parent="." unique_id=2050984881 instance=ExtResource("4_e8p81")]
 position = Vector2(176, 112)
+
+[node name="ShatterRock" parent="." unique_id=715629704 instance=ExtResource("6_76ugp")]
+position = Vector2(32, 48)
+
+[node name="ShatterRock2" parent="." unique_id=243150862 instance=ExtResource("6_76ugp")]
+position = Vector2(32, 64)
+
+[node name="ShatterRock3" parent="." unique_id=626604313 instance=ExtResource("6_76ugp")]
+position = Vector2(160, 48)
+
+[node name="ShatterRock4" parent="." unique_id=1936926342 instance=ExtResource("6_76ugp")]
+position = Vector2(208, 160)
+
+[node name="ShatterRock5" parent="." unique_id=622532168 instance=ExtResource("6_76ugp")]
+position = Vector2(224, 112)
+
+[node name="ShatterRock6" parent="." unique_id=1023533972 instance=ExtResource("6_76ugp")]
+position = Vector2(256, 112)
+
+[node name="IceRock" parent="." unique_id=805536525 instance=ExtResource("4_s1bpp")]
+position = Vector2(64, 96)
+
+[node name="IceRock2" parent="." unique_id=764899223 instance=ExtResource("4_s1bpp")]
+position = Vector2(80, 16)
+
+[node name="IceRock3" parent="." unique_id=892216762 instance=ExtResource("4_s1bpp")]
+position = Vector2(192, 64)
+
+[node name="IceRock4" parent="." unique_id=170165061 instance=ExtResource("4_s1bpp")]
+position = Vector2(224, 160)
+
+[node name="IceRock5" parent="." unique_id=886384536 instance=ExtResource("4_s1bpp")]
+position = Vector2(256, 160)
+
+[node name="IceRock6" parent="." unique_id=1475011015 instance=ExtResource("4_s1bpp")]
+position = Vector2(32, 208)
+
+[node name="Ladder" parent="." unique_id=447789062 instance=ExtResource("7_76ugp")]
+position = Vector2(16, 176)
+next_scene_path = "uid://bpaxugq1o5hhb"
