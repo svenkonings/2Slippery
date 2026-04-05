@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bqax3uufwi0yx"]
+
+[ext_resource type="Script" uid="uid://bs1wx36q2cel5" path="res://tutorial/tutorial.gd" id="1_kcami"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n6y5q"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.3529412)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="Tutorial" type="RichTextLabel" unique_id=1775102956]
+z_index = 2
+clip_contents = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_right = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/normal_font_size = 6
+theme_override_font_sizes/bold_font_size = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_n6y5q")
+bbcode_enabled = true
+text = "[b]Controls[/b]
+WASD / arrow keys - move
+R - reset
+"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+shortcut_keys_enabled = false
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_kcami")

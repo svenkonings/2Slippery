@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_fjysh"]
 [ext_resource type="PackedScene" uid="uid://bq5eego7peluk" path="res://levels/level2.tscn" id="6_pdpul"]
 [ext_resource type="PackedScene" uid="uid://crj7cd2fv1m7e" path="res://objects/ladder.tscn" id="7_8hd6v"]
+[ext_resource type="PackedScene" uid="uid://bqax3uufwi0yx" path="res://tutorial/tutorial.tscn" id="7_045es"]
 
 [node name="Level1" type="Node2D" unique_id=1791475110]
 y_sort_enabled = true
@@ -23,6 +24,12 @@ position = Vector2(48, 16)
 
 [node name="PlayerCamera" type="Camera2D" parent="Player" unique_id=253649786]
 offset = Vector2(8, 8)
+
+[node name="Tutorial" parent="Player/PlayerCamera" unique_id=1775102956 instance=ExtResource("7_045es")]
+offset_left = -34.0
+offset_top = -11.0
+offset_right = 50.0
+offset_bottom = 27.0
 
 [node name="BackgroundMusic" parent="." unique_id=765666589 instance=ExtResource("3_55gdq")]
 
