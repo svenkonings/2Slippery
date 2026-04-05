@@ -12,7 +12,7 @@ config_version=5
 
 config/name="2Slippery"
 config/description="Sequel to the smash hit: Slippery!!"
-run/main_scene="uid://bsavah1kvo8vh"
+run/main_scene="uid://bpaxugq1o5hhb"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 boot_splash/show_image=false
 boot_splash/use_filter=false
