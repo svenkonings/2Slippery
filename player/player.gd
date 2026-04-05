@@ -12,6 +12,7 @@ const SPEED := 150.0
 @onready var bump_sound: AudioStreamPlayer = %BumpSound
 
 var last_position := Vector2.ZERO
+var code_step := 0
 
 
 func _ready() -> void:
@@ -51,9 +52,42 @@ func _physics_process(delta: float) -> void:
 			var collider := collision.get_collider()
 			if collider.has_method("player_collision"):
 				collider.player_collision(self, collision)
+	
+	check_code()
 
 
-func fall(fall_position: Vector2, fall_direction: Vector2):
+func check_code() -> void:
+	if not (
+		Input.is_action_just_pressed("ui_up") ||
+		Input.is_action_just_pressed("ui_down") ||
+		Input.is_action_just_pressed("ui_left") ||
+		Input.is_action_just_pressed("ui_right") ||
+		Input.is_action_just_pressed("A") ||
+		Input.is_action_just_pressed("B")
+	):
+		return
+	
+	if (
+		code_step == 0 && Input.is_action_just_pressed("ui_up") ||
+		code_step == 1 && Input.is_action_just_pressed("ui_up") ||
+		code_step == 2 && Input.is_action_just_pressed("ui_down") ||
+		code_step == 3 && Input.is_action_just_pressed("ui_down") ||
+		code_step == 4 && Input.is_action_just_pressed("ui_left") ||
+		code_step == 5 && Input.is_action_just_pressed("ui_right") ||
+		code_step == 6 && Input.is_action_just_pressed("ui_left") ||
+		code_step == 7 && Input.is_action_just_pressed("ui_right") ||
+		code_step == 8 && Input.is_action_just_pressed("A") ||
+		code_step == 9 && Input.is_action_just_pressed("B")
+	):
+		code_step += 1
+	else:
+		code_step = 0
+	
+	if code_step == 10:
+		print("KONAMI")
+
+
+func fall(fall_position: Vector2, fall_direction: Vector2) -> void:
 	global_position = fall_position
 	player_sprite.texture = PLAYER_UP
 	var fall_angle := fall_direction.rotated(0.5 * PI).angle()
