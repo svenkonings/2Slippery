@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://tynmedidmay" path="res://sounds/bump.wav" id="3_g1dw6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rkbax"]
-size = Vector2(11, 11)
+size = Vector2(12, 12)
 
 [node name="Player" type="CharacterBody2D" unique_id=411533279 groups=["player"]]
 z_index = 1

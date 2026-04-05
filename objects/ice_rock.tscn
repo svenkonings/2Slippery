@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://tynmedidmay" path="res://sounds/bump.wav" id="3_gqrue"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qx0nj"]
-size = Vector2(16, 16)
+size = Vector2(15, 15)
 
 [node name="IceRock" type="AnimatableBody2D" unique_id=805536525]
 sync_to_physics = false

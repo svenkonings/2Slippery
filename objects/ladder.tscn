@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://dqomgm1u44jg7" path="res://objects/ladder.gd" id="1_fl55t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nse5v"]
-size = Vector2(16, 16)
+size = Vector2(15, 15)
 
 [node name="Ladder" type="Area2D" unique_id=447789062]
 z_index = 1
