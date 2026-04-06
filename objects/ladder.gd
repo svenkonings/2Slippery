@@ -4,7 +4,7 @@ extends Area2D
 @export var next_scene_path: String
 
 @onready var level_complete_sound: AudioStreamPlayer = %LevelCompleteSound
-@onready var level_complete_particles: GPUParticles2D = %LevelCompleteParticles
+@onready var level_complete_particles: CPUParticles2D = %LevelCompleteParticles
 
 
 func _on_body_entered(body: Node2D) -> void:
