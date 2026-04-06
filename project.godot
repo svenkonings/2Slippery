@@ -15,9 +15,9 @@ config/description="Sequel to the smash hit: Slippery!!"
 config/version="2"
 run/main_scene="uid://bpaxugq1o5hhb"
 config/features=PackedStringArray("4.6", "GL Compatibility")
-boot_splash/show_image=false
 boot_splash/use_filter=false
-config/icon="uid://nhoeolinmxm6"
+boot_splash/image="uid://ba15idt7dh2ke"
+config/icon="uid://ba15idt7dh2ke"
 
 [display]
 
