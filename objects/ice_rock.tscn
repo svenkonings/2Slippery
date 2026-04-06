@@ -8,6 +8,7 @@
 size = Vector2(15, 15)
 
 [node name="IceRock" type="AnimatableBody2D" unique_id=805536525]
+z_index = 2
 sync_to_physics = false
 script = ExtResource("1_wwbyb")
 

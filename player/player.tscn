@@ -8,8 +8,9 @@
 size = Vector2(12, 12)
 
 [node name="Player" type="CharacterBody2D" unique_id=411533279 groups=["player"]]
-z_index = 1
+z_index = 3
 y_sort_enabled = true
+collision_mask = 3
 motion_mode = 1
 platform_on_leave = 2
 script = ExtResource("1_rkbax")

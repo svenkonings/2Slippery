@@ -14,7 +14,7 @@ corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
 [node name="Tutorial" type="RichTextLabel" unique_id=1775102956]
-z_index = 2
+z_index = 4
 clip_contents = false
 anchors_preset = 8
 anchor_left = 0.5

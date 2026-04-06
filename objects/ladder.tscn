@@ -8,7 +8,7 @@
 size = Vector2(15, 15)
 
 [node name="Ladder" type="Area2D" unique_id=447789062]
-z_index = 1
+z_index = 3
 y_sort_enabled = true
 monitorable = false
 script = ExtResource("1_fl55t")

@@ -8,6 +8,7 @@
 size = Vector2(15, 15)
 
 [node name="CrackedIce" type="Area2D" unique_id=91749290]
+z_index = 1
 script = ExtResource("1_aawuu")
 
 [node name="CrackedIceSprite" type="Sprite2D" parent="." unique_id=282748135]
