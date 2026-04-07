@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="4_e8p81"]
 [ext_resource type="PackedScene" uid="uid://cakgxvnx0fq81" path="res://objects/ice_rock.tscn" id="4_s1bpp"]
 [ext_resource type="PackedScene" uid="uid://vfxc7e1h4m0y" path="res://objects/shatter_rock.tscn" id="6_76ugp"]
+[ext_resource type="PackedScene" uid="uid://ty8xrtgvecjt" path="res://objects/broken_ice.tscn" id="6_e8p81"]
 [ext_resource type="PackedScene" uid="uid://crj7cd2fv1m7e" path="res://objects/ladder.tscn" id="7_76ugp"]
 
 [node name="Level2" type="Node2D" unique_id=1791475110]
@@ -130,6 +131,12 @@ position = Vector2(272, 240)
 [node name="Rock37" parent="." unique_id=2050984881 instance=ExtResource("4_e8p81")]
 position = Vector2(176, 112)
 
+[node name="Rock38" parent="." unique_id=835238822 instance=ExtResource("4_e8p81")]
+position = Vector2(320, 112)
+
+[node name="Rock39" parent="." unique_id=1529805250 instance=ExtResource("4_e8p81")]
+position = Vector2(48, 192)
+
 [node name="ShatterRock" parent="." unique_id=715629704 instance=ExtResource("6_76ugp")]
 position = Vector2(32, 48)
 
@@ -165,6 +172,9 @@ position = Vector2(256, 160)
 
 [node name="IceRock6" parent="." unique_id=1475011015 instance=ExtResource("4_s1bpp")]
 position = Vector2(32, 208)
+
+[node name="BrokenIce" parent="." unique_id=1818019751 instance=ExtResource("6_e8p81")]
+position = Vector2(32, 176)
 
 [node name="Ladder" parent="." unique_id=447789062 instance=ExtResource("7_76ugp")]
 position = Vector2(16, 176)
