@@ -7,6 +7,11 @@ const BROKEN_ICE := preload("uid://ty8xrtgvecjt")
 @onready var ice_cracking_sound: AudioStreamPlayer = %IceCrackingSound
 
 
+func _ready() -> void:
+	if OS.get_name() == "Web":
+		AudioServer.register_stream_as_sample(ice_cracking_sound.stream)
+
+
 func _on_body_exited(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		ice_cracking_sound.finished.connect(queue_free)

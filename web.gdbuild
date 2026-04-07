@@ -14,7 +14,9 @@
 		"module_msdfgen_enabled": false,
 		"module_openxr_enabled": false,
 		"rendering_device": false,
-		"vulkan": false
+		"vulkan": false,
+		"wayland": false,
+		"x11": false
 	},
 	"disabled_classes": [
 		"AESContext",
@@ -36,7 +38,6 @@
 		"AudioListener2D",
 		"AudioSample",
 		"AudioSamplePlayback",
-		"AudioServer",
 		"AudioStreamGenerator",
 		"AudioStreamInteractive",
 		"AudioStreamMicrophone",
@@ -201,7 +202,6 @@
 		"Node3DGizmo",
 		"Noise",
 		"NoiseTexture2D",
-		"OS",
 		"Occluder3D",
 		"OccluderPolygon2D",
 		"OggPacketSequence",

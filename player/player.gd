@@ -18,6 +18,8 @@ var code_step := 0
 
 func _ready() -> void:
 	last_position = global_position
+	if OS.get_name() == "Web":
+		AudioServer.register_stream_as_sample(bump_sound.stream)
 
 
 func _physics_process(delta: float) -> void:

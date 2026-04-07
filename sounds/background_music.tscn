@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://jpmkmxq7nmlf"]
 
 [ext_resource type="AudioStream" uid="uid://cndbt11foikwr" path="res://sounds/background.mp3" id="1_67hjf"]
+[ext_resource type="Script" uid="uid://csocu6iyk57dx" path="res://sounds/background_music.gd" id="2_w4xhg"]
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" unique_id=765666589]
 stream = ExtResource("1_67hjf")
 autoplay = true
 parameters/looping = true
+script = ExtResource("2_w4xhg")

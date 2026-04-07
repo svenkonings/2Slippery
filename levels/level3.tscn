@@ -2,7 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://jkxfvvo4m74n" path="res://tiles/ice_tiles.tscn" id="1_1xfnq"]
 [ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_6uckl"]
-[ext_resource type="PackedScene" uid="uid://jpmkmxq7nmlf" path="res://sounds/background_music.tscn" id="3_d6jip"]
 [ext_resource type="PackedScene" uid="uid://vfxc7e1h4m0y" path="res://objects/shatter_rock.tscn" id="4_1xfnq"]
 [ext_resource type="PackedScene" uid="uid://cakgxvnx0fq81" path="res://objects/ice_rock.tscn" id="5_6uckl"]
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_d6jip"]
@@ -20,8 +19,6 @@ position = Vector2(16, 48)
 
 [node name="PlayerCamera" type="Camera2D" parent="Player" unique_id=253649786]
 offset = Vector2(8, 8)
-
-[node name="BackgroundMusic" parent="." unique_id=765666589 instance=ExtResource("3_d6jip")]
 
 [node name="Rock" parent="." unique_id=143095066 instance=ExtResource("6_d6jip")]
 position = Vector2(48, 128)

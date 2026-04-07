@@ -19,6 +19,10 @@ boot_splash/use_filter=false
 boot_splash/image="uid://ba15idt7dh2ke"
 config/icon="uid://ba15idt7dh2ke"
 
+[autoload]
+
+BackgroundMusic="uid://jpmkmxq7nmlf"
+
 [display]
 
 window/size/viewport_width=256
