@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bqax3uufwi0yx"]
 
-[ext_resource type="Script" uid="uid://bs1wx36q2cel5" path="res://tutorial/tutorial.gd" id="1_kcami"]
+[ext_resource type="Script" uid="uid://bs1wx36q2cel5" path="res://util/tutorial.gd" id="1_kcami"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n6y5q"]
 content_margin_left = 4.0

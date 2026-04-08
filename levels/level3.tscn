@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://jkxfvvo4m74n" path="res://tiles/ice_tiles.tscn" id="1_1xfnq"]
 [ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_6uckl"]
+[ext_resource type="PackedScene" uid="uid://cyy1xra217fge" path="res://util/transition.tscn" id="3_6uckl"]
 [ext_resource type="PackedScene" uid="uid://vfxc7e1h4m0y" path="res://objects/shatter_rock.tscn" id="4_1xfnq"]
 [ext_resource type="PackedScene" uid="uid://cakgxvnx0fq81" path="res://objects/ice_rock.tscn" id="5_6uckl"]
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_d6jip"]
@@ -19,6 +20,13 @@ position = Vector2(16, 48)
 
 [node name="PlayerCamera" type="Camera2D" parent="Player" unique_id=253649786]
 offset = Vector2(8, 8)
+
+[node name="Transition" parent="Player/PlayerCamera" unique_id=1395393636 instance=ExtResource("3_6uckl")]
+unique_name_in_owner = true
+offset_left = -120.0
+offset_top = -64.0
+offset_right = 136.0
+offset_bottom = 80.0
 
 [node name="Rock" parent="." unique_id=143095066 instance=ExtResource("6_d6jip")]
 position = Vector2(48, 128)

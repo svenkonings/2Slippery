@@ -11,6 +11,7 @@ const SPEED := 150.0
 
 @onready var player_sprite: Sprite2D = %PlayerSprite
 @onready var bump_sound: AudioStreamPlayer = %BumpSound
+@onready var transition: Transition = %Transition
 
 var last_position := Vector2.ZERO
 var code_step := 0
@@ -24,7 +25,7 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("reset"):
-		get_tree().reload_current_scene()
+		transition.reset()
 	# Player can only move when they've stopped sliding
 	if velocity == Vector2.ZERO:
 		if Input.is_action_just_pressed("ui_up"):
@@ -87,7 +88,7 @@ func check_code() -> void:
 		code_step = 0
 	
 	if code_step == 10:
-		get_tree().change_scene_to_file.call_deferred(LEVEL_3)
+		transition.transition_to.call_deferred(LEVEL_3)
 
 
 func fall(fall_position: Vector2, fall_direction: Vector2) -> void:

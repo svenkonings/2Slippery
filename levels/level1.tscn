@@ -2,9 +2,10 @@
 
 [ext_resource type="PackedScene" uid="uid://jkxfvvo4m74n" path="res://tiles/ice_tiles.tscn" id="1_76ugp"]
 [ext_resource type="PackedScene" uid="uid://b383m3ql0lls1" path="res://player/player.tscn" id="2_e8p81"]
+[ext_resource type="PackedScene" uid="uid://cyy1xra217fge" path="res://util/transition.tscn" id="4_pdpul"]
 [ext_resource type="PackedScene" uid="uid://bf7laop8411ov" path="res://objects/rock.tscn" id="6_fjysh"]
 [ext_resource type="PackedScene" uid="uid://crj7cd2fv1m7e" path="res://objects/ladder.tscn" id="7_8hd6v"]
-[ext_resource type="PackedScene" uid="uid://bqax3uufwi0yx" path="res://tutorial/tutorial.tscn" id="7_045es"]
+[ext_resource type="PackedScene" uid="uid://bqax3uufwi0yx" path="res://util/tutorial.tscn" id="7_045es"]
 
 [node name="Level1" type="Node2D" unique_id=1791475110]
 y_sort_enabled = true
@@ -23,6 +24,13 @@ offset_left = -34.0
 offset_top = -11.0
 offset_right = 50.0
 offset_bottom = 27.0
+
+[node name="Transition" parent="Player/PlayerCamera" unique_id=1395393636 instance=ExtResource("4_pdpul")]
+unique_name_in_owner = true
+offset_left = -120.0
+offset_top = -64.0
+offset_right = 136.0
+offset_bottom = 80.0
 
 [node name="Rock" parent="." unique_id=731096784 instance=ExtResource("6_fjysh")]
 position = Vector2(0, 16)
