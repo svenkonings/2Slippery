@@ -145,6 +145,12 @@ position = Vector2(320, 112)
 [node name="Rock39" parent="." unique_id=1529805250 instance=ExtResource("4_e8p81")]
 position = Vector2(48, 192)
 
+[node name="Rock40" parent="." unique_id=627103660 instance=ExtResource("4_e8p81")]
+position = Vector2(320, 144)
+
+[node name="Rock41" parent="." unique_id=1889376623 instance=ExtResource("4_e8p81")]
+position = Vector2(320, 176)
+
 [node name="ShatterRock" parent="." unique_id=715629704 instance=ExtResource("6_76ugp")]
 position = Vector2(32, 48)
 
